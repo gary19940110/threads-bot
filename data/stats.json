@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:04:24.381152+08:00",
+  "updated_at": "2026-11-29T11:09:12.660619+08:00",
   "hooks": {
     "H06": {
       "n": 3,
@@ -19,9 +19,9 @@
     },
     "H05": {
       "n": 4,
-      "avg_views": 85,
+      "avg_views": 86,
       "avg_eng": 7.0,
-      "avg_score": 225.2,
+      "avg_score": 225.5,
       "name": "二選一",
       "status": "觀察"
     },
@@ -109,9 +109,9 @@
     },
     "poll": {
       "n": 1,
-      "avg_views": 62,
+      "avg_views": 63,
       "avg_eng": 3.0,
-      "avg_score": 122.0
+      "avg_score": 123.0
     },
     "listing": {
       "n": 14,
@@ -133,7 +133,7 @@
     {
       "id": "202610182200-s4",
       "first_line": "明天如果真的開低走低，你會怎麼做？",
-      "views": 62,
+      "views": 63,
       "replies": 1,
       "permalink": "https://www.threads.com/@jng01.10/post/Deo3FkslNYj",
       "hook_id": "H05"
