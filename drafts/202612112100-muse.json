@@ -1,6 +1,6 @@
 {
   "id": "202612112100-muse",
-  "status": "pending",
+  "status": "approved",
   "type": "knowledge",
   "hook_id": "",
   "listing_id": null,
@@ -40,5 +40,12 @@
     "sign": false
   },
   "error": "",
-  "tries": 0
+  "tries": 0,
+  "share": {
+    "fb": true,
+    "ig": true,
+    "yt": true,
+    "yt_title": ""
+  },
+  "approved_at": "2026-12-11T13:00:11.756Z"
 }
