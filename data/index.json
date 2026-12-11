@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T19:44:51.038917+08:00",
+  "updated_at": "2026-12-11T20:34:26.543878+08:00",
   "drafts": [
+    {
+      "id": "202612112100-muse",
+      "status": "pending",
+      "type": "knowledge",
+      "hook_id": "",
+      "publish_at": "2026-12-11T21:00:00+08:00",
+      "posted_at": null,
+      "permalink": null,
+      "first_line": "Meta 的 AI 助理 Muse，台灣 12/10 開放了🇹🇼",
+      "metrics": null,
+      "error": "",
+      "images": 0,
+      "videos": 0,
+      "lib_id": "",
+      "share": {}
+    },
     {
       "id": "202610251344-5nc",
       "status": "posted",
