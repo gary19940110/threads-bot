@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:40:09.187748+08:00",
+  "updated_at": "2026-12-12T19:55:14.394652+08:00",
   "hooks": {
     "H06": {
       "n": 3,
@@ -50,10 +50,10 @@
       "status": "觀察"
     },
     "—": {
-      "n": 16,
-      "avg_views": 355,
-      "avg_eng": 6.2,
-      "avg_score": 479.9,
+      "n": 17,
+      "avg_views": 339,
+      "avg_eng": 8.4,
+      "avg_score": 507.6,
       "name": "—",
       "status": "主力"
     },
@@ -84,10 +84,10 @@
   },
   "types": {
     "knowledge": {
-      "n": 19,
-      "avg_views": 204,
-      "avg_eng": 3.8,
-      "avg_score": 280.9
+      "n": 20,
+      "avg_views": 198,
+      "avg_eng": 5.8,
+      "avg_score": 314.4
     },
     "area": {
       "n": 2,
@@ -120,7 +120,7 @@
       "avg_score": 474.3
     }
   },
-  "median_views": 236,
+  "median_views": 229,
   "low_posts": [
     {
       "id": "202610182100-w",
@@ -153,8 +153,8 @@
       "avg_views": 352
     },
     "21": {
-      "n": 9,
-      "avg_views": 196
+      "n": 10,
+      "avg_views": 186
     },
     "8": {
       "n": 1,
