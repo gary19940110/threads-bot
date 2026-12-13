@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:55:14.394652+08:00",
+  "updated_at": "2026-12-13T17:43:48.029237+08:00",
   "hooks": {
     "H06": {
       "n": 3,
@@ -51,9 +51,9 @@
     },
     "—": {
       "n": 17,
-      "avg_views": 339,
+      "avg_views": 340,
       "avg_eng": 8.4,
-      "avg_score": 507.6,
+      "avg_score": 507.9,
       "name": "—",
       "status": "主力"
     },
@@ -85,9 +85,9 @@
   "types": {
     "knowledge": {
       "n": 20,
-      "avg_views": 198,
+      "avg_views": 199,
       "avg_eng": 5.8,
-      "avg_score": 314.4
+      "avg_score": 314.6
     },
     "area": {
       "n": 2,
